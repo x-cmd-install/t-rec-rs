@@ -58,12 +58,12 @@ x install t-rec-rs
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 0 | 0 | 6 | 0 | 0 | 0 |
-| last180d | 2026-06-15 | 2 | 4 | 9 | 0 | 0 | 9 |
-| 360d | 2025-12-17 | 5 | 15 | 13 | 1 | 1 | 25 |
-| last720d | 2024-12-22 | 12 | 65 | 14 | 8 | 6 | 103 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 0 | 0 | 5 | 0 | 0 | 0 |
+| last180d | 2026-06-16 | 2 | 4 | 9 | 0 | 0 | 8 |
+| 360d | 2025-12-18 | 5 | 15 | 13 | 1 | 1 | 21 |
+| last720d | 2024-12-23 | 12 | 65 | 14 | 8 | 6 | 103 |
 
 ## Release 资产
 
@@ -72,6 +72,15 @@ x install t-rec-rs
 | [t-rec-v0.8.2-x86_64-apple-darwin.tar.gz](https://github.com/sassman/t-rec-rs/releases/download/v0.8.2/t-rec-v0.8.2-x86_64-apple-darwin.tar.gz) | 2.3 MiB | `native/darwin/x64` |
 | [t-rec-v0.8.2-x86_64-unknown-linux-musl.tar.gz](https://github.com/sassman/t-rec-rs/releases/download/v0.8.2/t-rec-v0.8.2-x86_64-unknown-linux-musl.tar.gz) | 2.6 MiB | `native/linux/x64/musl` |
 | [t-rec_0.8.2-1_amd64.deb](https://github.com/sassman/t-rec-rs/releases/download/v0.8.2/t-rec_0.8.2-1_amd64.deb) | 2.0 MiB | `runtime/deb/amd64` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/t-rec-rs) 上共有 **16** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.8.2` | ✅ latest |
+| Nix unstable | `0.8.2` | ✅ latest |
 
 ## 改进这些数据
 
@@ -82,4 +91,4 @@ t-rec-rs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T15:13:45Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T15:06:25Z._
