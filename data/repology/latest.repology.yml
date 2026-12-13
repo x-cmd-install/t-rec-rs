@@ -1,15 +1,3 @@
-- repo: nix_stable_25_05
-  srcname: t-rec
-  visiblename: t-rec
-  version: 0.7.9
-  origversion: null
-  status: outdated
-  summary: Blazingly fast terminal recorder that generates animated gif images for the web written in rust
-  maintainers:
-    - operator+nix@hoverbear.org
-    - mail@beyermatthias.de
-  licenses:
-    - GPL-3.0-only
 - repo: aur
   srcname: t-rec
   binname: t-rec
@@ -98,6 +86,18 @@
     - mail@beyermatthias.de
   licenses:
     - GPL-3.0-only
+- repo: nix_stable_25_05
+  srcname: t-rec
+  visiblename: t-rec
+  version: 0.7.9
+  origversion: null
+  status: outdated
+  summary: Blazingly fast terminal recorder that generates animated gif images for the web written in rust
+  maintainers:
+    - operator+nix@hoverbear.org
+    - mail@beyermatthias.de
+  licenses:
+    - GPL-3.0-only
 - repo: nix_stable_25_11
   srcname: t-rec
   visiblename: t-rec
@@ -111,6 +111,18 @@
   licenses:
     - GPL-3.0-only
 - repo: nix_stable_26_05
+  srcname: t-rec
+  visiblename: t-rec
+  version: 0.8.2
+  origversion: null
+  status: newest
+  summary: Blazingly fast terminal recorder that generates animated gif images for the web written in rust
+  maintainers:
+    - operator+nix@hoverbear.org
+    - mail@beyermatthias.de
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_26_11
   srcname: t-rec
   visiblename: t-rec
   version: 0.8.2
