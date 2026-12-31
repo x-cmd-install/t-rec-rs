@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,265 · **Forks**: 36 · **Open issues**: 52 · **Contributors**: 13
+- **Stars**: 1,264 · **Forks**: 36 · **Open issues**: 52 · **Contributors**: 13
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 1 | 2 | 9 | 0 | 0 | 4 |
-| 360d | 2026-01-04 | 4 | 12 | 12 | 1 | 1 | 20 |
-| last720d | 2025-01-09 | 12 | 65 | 14 | 8 | 6 | 103 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 1 | 2 | 9 | 0 | 0 | 4 |
+| 360d | 2026-01-05 | 4 | 12 | 12 | 1 | 1 | 20 |
+| last720d | 2025-01-10 | 12 | 64 | 14 | 8 | 6 | 103 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for t-rec-rs lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:59:44Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:02:05Z._
